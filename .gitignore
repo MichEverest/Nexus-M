@@ -1,0 +1,12 @@
+# Carpetas de dependencias (Aquí está el secreto)
+node_modules/
+__pycache__/
+*.pyc
+
+# Entornos virtuales de Python
+venv/
+.env
+
+# Archivos de Vite/Build
+dist/
+.vite/
